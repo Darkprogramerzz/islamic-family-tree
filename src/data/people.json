@@ -1,0 +1,320 @@
+[
+  {
+    "id": "P001",
+    "name": "Muhammad ibn Abdullah",
+    "arabicName": "محمد بن عبد الله",
+    "gender": "male",
+    "birthYear": 570,
+    "deathYear": 632,
+    "father": "P002",
+    "mother": "P003",
+    "spouses": [
+      "P010",
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P015",
+      "P016",
+      "P017",
+      "P018",
+      "P019",
+      "P020"
+    ],
+    "children": [
+      "P100",
+      "P101",
+      "P102",
+      "P103",
+      "P104",
+      "P105",
+      "P106"
+    ],
+    "tribe": "T001",
+    "clan": "C001",
+    "title": "Prophet"
+  },
+
+  {
+    "id": "P002",
+    "name": "Abdullah ibn Abd al-Muttalib",
+    "arabicName": "عبد الله بن عبد المطلب",
+    "gender": "male",
+    "father": "P004",
+    "mother": "P005",
+    "spouses": ["P003"],
+    "children": ["P001"],
+    "tribe": "T001",
+    "clan": "C001"
+  },
+  {
+    "id": "P003",
+    "name": "Aminah bint Wahb",
+    "arabicName": "آمنة بنت وهب",
+    "gender": "female",
+    "spouses": ["P002"],
+    "children": ["P001"]
+  },
+
+  {
+    "id": "P004",
+    "name": "Abd al-Muttalib",
+    "arabicName": "عبد المطلب",
+    "gender": "male",
+    "children": [
+      "P002",
+      "P030",
+      "P031",
+      "P032"
+    ],
+    "tribe": "T001",
+    "clan": "C001",
+    "title": "Leader of Banu Hashim"
+  },
+  {
+    "id": "P005",
+    "name": "Fatimah bint Amr",
+    "arabicName": "فاطمة بنت عمرو",
+    "gender": "female",
+    "spouses": ["P004"],
+    "children": [
+      "P002",
+      "P030",
+      "P031",
+      "P032"
+    ]
+  },
+
+  {
+    "id": "P030",
+    "name": "Abu Talib ibn Abd al-Muttalib",
+    "arabicName": "أبو طالب بن عبد المطلب",
+    "gender": "male",
+    "father": "P004",
+    "mother": "P005",
+    "children": ["P110"],
+    "tribe": "T001",
+    "clan": "C001"
+  },
+  {
+    "id": "P031",
+    "name": "Hamza ibn Abd al-Muttalib",
+    "arabicName": "حمزة بن عبد المطلب",
+    "gender": "male",
+    "father": "P004",
+    "mother": "P005",
+    "tribe": "T001",
+    "clan": "C001"
+  },
+  {
+    "id": "P032",
+    "name": "Al-Abbas ibn Abd al-Muttalib",
+    "arabicName": "العباس بن عبد المطلب",
+    "gender": "male",
+    "father": "P004",
+    "mother": "P005",
+    "tribe": "T001",
+    "clan": "C001"
+  },
+
+  {
+    "id": "P010",
+    "name": "Khadijah bint Khuwaylid",
+    "arabicName": "خديجة بنت خويلد",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": [
+      "P100",
+      "P101",
+      "P102",
+      "P103",
+      "P104",
+      "P105"
+    ]
+  },
+  {
+    "id": "P011",
+    "name": "Sawdah bint Zam'ah",
+    "arabicName": "سودة بنت زمعة",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P012",
+    "name": "Aisha bint Abu Bakr",
+    "arabicName": "عائشة بنت أبي بكر",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P013",
+    "name": "Hafsah bint Umar",
+    "arabicName": "حفصة بنت عمر",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P014",
+    "name": "Zaynab bint Khuzaymah",
+    "arabicName": "زينب بنت خزيمة",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P015",
+    "name": "Umm Salamah",
+    "arabicName": "أم سلمة",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P016",
+    "name": "Zaynab bint Jahsh",
+    "arabicName": "زينب بنت جحش",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P017",
+    "name": "Juwayriyah bint al-Harith",
+    "arabicName": "جويرية بنت الحارث",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P018",
+    "name": "Umm Habibah",
+    "arabicName": "أم حبيبة",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P019",
+    "name": "Safiyyah bint Huyayy",
+    "arabicName": "صفية بنت حيي",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+  {
+    "id": "P020",
+    "name": "Maymunah bint al-Harith",
+    "arabicName": "ميمونة بنت الحارث",
+    "gender": "female",
+    "spouses": ["P001"],
+    "children": []
+  },
+
+  {
+    "id": "P100",
+    "name": "Qasim ibn Muhammad",
+    "arabicName": "القاسم بن محمد",
+    "gender": "male",
+    "father": "P001",
+    "mother": "P010",
+    "children": []
+  },
+  {
+    "id": "P101",
+    "name": "Zaynab bint Muhammad",
+    "arabicName": "زينب بنت محمد",
+    "gender": "female",
+    "father": "P001",
+    "mother": "P010",
+    "children": []
+  },
+  {
+    "id": "P102",
+    "name": "Ruqayyah bint Muhammad",
+    "arabicName": "رقية بنت محمد",
+    "gender": "female",
+    "father": "P001",
+    "mother": "P010",
+    "children": []
+  },
+  {
+    "id": "P103",
+    "name": "Umm Kulthum bint Muhammad",
+    "arabicName": "أم كلثوم بنت محمد",
+    "gender": "female",
+    "father": "P001",
+    "mother": "P010",
+    "children": []
+  },
+
+  {
+    "id": "P104",
+    "name": "Fatimah al-Zahra",
+    "arabicName": "فاطمة الزهراء",
+    "gender": "female",
+    "father": "P001",
+    "mother": "P010",
+    "spouses": ["P110"],
+    "children": [
+      "P120",
+      "P121"
+    ],
+    "title": "Daughter of the Prophet"
+  },
+
+  {
+    "id": "P105",
+    "name": "Abdullah ibn Muhammad",
+    "arabicName": "عبد الله بن محمد",
+    "gender": "male",
+    "father": "P001",
+    "mother": "P010",
+    "children": []
+  },
+
+  {
+    "id": "P106",
+    "name": "Ibrahim ibn Muhammad",
+    "arabicName": "إبراهيم بن محمد",
+    "gender": "male",
+    "father": "P001",
+    "children": []
+  },
+
+  {
+    "id": "P110",
+    "name": "Ali ibn Abi Talib",
+    "arabicName": "علي بن أبي طالب",
+    "gender": "male",
+    "father": "P030",
+    "spouses": ["P104"],
+    "children": [
+      "P120",
+      "P121"
+    ],
+    "title": "Fourth Rashidun Caliph"
+  },
+
+  {
+    "id": "P120",
+    "name": "Hasan ibn Ali",
+    "arabicName": "الحسن بن علي",
+    "gender": "male",
+    "father": "P110",
+    "mother": "P104",
+    "children": []
+  },
+
+  {
+    "id": "P121",
+    "name": "Husayn ibn Ali",
+    "arabicName": "الحسين بن علي",
+    "gender": "male",
+    "father": "P110",
+    "mother": "P104",
+    "children": []
+  }
+]
