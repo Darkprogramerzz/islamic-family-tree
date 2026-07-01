@@ -1,15 +1,8 @@
 export type RelationshipType =
   | "father"
   | "mother"
-  | "spouse"
-  | "child"
-  | "brother"
-  | "sister"
-  | "uncle"
-  | "aunt"
-  | "cousin"
-  | "grandfather"
-  | "grandmother";
+  | "spouse";
+
 
 export interface Relationship {
   id: string;

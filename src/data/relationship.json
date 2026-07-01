@@ -1,5 +1,10 @@
 [
   {
+  "source": "P001",
+  "target": "P104",
+  "type": "father"
+  },
+  {
     "id": "R001",
     "source": "P002",
     "target": "P001",
