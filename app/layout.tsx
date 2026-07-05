@@ -1,10 +1,18 @@
- 
-export default function Layout({ children }: { children: React.ReactNode }) {
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Islamic Family Tree',
+  description: 'A family tree app',
+}
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
   return (
-    <html>
-      <body>
-        {children}
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   )
 }

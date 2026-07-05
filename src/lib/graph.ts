@@ -7,8 +7,8 @@ const nodeWidth = 220;
 const nodeHeight = 80;
 
 export function buildGraph() {
+  const visible = new Set(["P001"]);
   const g = new dagre.graphlib.Graph();
-
   g.setDefaultEdgeLabel(() => ({}));
 
   g.setGraph({
@@ -57,16 +57,22 @@ export function buildGraph() {
     };
   });
 
-  const edges = relationships.map((r) => ({
-    id: r.id,
-    source: r.source,
-    target: r.target,
-    label: r.type,
-    animated: false,
-  }));
+  const edges = relationships
+    .filter(
+      (r) =>
+        r.type === "father" ||
+        r.type === "mother" ||
+        r.type === "spouse"
+    )
+    .map((r, index) => ({
+      id: `edge-${index}`,
+      source: r.source,
+      target: r.target,
+      label:r.type,
+    }));
+    return {
+      nodes: layoutedNodes,
+      edges,
+    };
 
-  return {
-    nodes: layoutedNodes,
-    edges,
-  };
 }

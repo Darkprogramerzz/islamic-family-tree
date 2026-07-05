@@ -1,41 +1,35 @@
-import {
-  getPerson,
-  getChildren,
-  getParents,
-  getSpouses
-} from "@/src/lib/people";
+"use client";
 
-export default function TestPage() {
-  const prophet = getPerson("P001");
-  const children = getChildren("P001");
-  const spouses = getSpouses("P001");
-  const parents = getParents("P001");
+import { useState } from "react";
+import SearchBar from "@/src/components/SearchBar";
+import FamilyGraph from "@/src/components/FamilyGraph";
+
+export default function HomePage() {
+  const [selectedId, setSelectedId] =
+    useState("P001");
 
   return (
-    <main className="p-10">
-      <h1>{prophet?.name}</h1>
+    <div
+      style={{
+        width: "100vw",
+        height: "100vh",
+        display: "flex",
+        flexDirection: "column",
+      }}
+    >
+      <SearchBar onSelect={setSelectedId} />
 
-      <h2>Parents</h2>
-      <ul>
-        {parents.map((p) => (
-          <li key={p.id}>{p.name}</li>
-        ))}
-      </ul>
-
-      <h2>Spouses</h2>
-      <ul>
-        {spouses.map((p) => (
-          <li key={p.id}>{p.name}</li>
-        ))}
-      </ul>
-
-      <h2>Children</h2>
-      <ul>
-        {children.map((p) => (
-          <li key={p.id}>{p.name}</li>
-        ))}
-      </ul>
-    </main>
+      <div
+        style={{
+          flex: 1,
+          minHeight: 0,
+        }}
+      >
+        <FamilyGraph
+          selectedId={selectedId}
+          onSelect={setSelectedId}
+        />
+      </div>
+    </div>
   );
 }
-
