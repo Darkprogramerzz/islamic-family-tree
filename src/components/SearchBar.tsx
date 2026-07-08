@@ -13,7 +13,7 @@ export default function SearchBar({
   const results = q ? searchPeople(q) : [];
 
   return (
-    <div className="p-4 bg-white border-b">
+    <div className="p-4 bg-white border-b" >
       <input
         value={q}
         onChange={(e) => setQ(e.target.value)}

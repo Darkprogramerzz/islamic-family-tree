@@ -2,57 +2,62 @@
 
 import { getPerson } from "@/src/lib/people";
 
+type Props = {
+  personId?: string;
+  open: boolean;
+  onClose: () => void;
+};
+
 export default function PersonInfo({
   personId,
   open,
   onClose,
-}: {
-  personId?: string;
-  open: boolean;
-  onClose: () => void;
-}) {
-  const person = personId
-    ? getPerson(personId)
-    : undefined;
+}: Props) {
+  const person = personId ? getPerson(personId) : null;
 
   return (
     <div
       className={`
-        absolute top-0 right-0
-        h-full w-96 bg-white shadow-2xl
-        transition-transform duration-300
-        z-50
-        ${open ? "translate-x-0" : "translate-x-full"}
+
       `}
     >
       <div className="flex items-center justify-between p-4 border-b">
-        <h2 className="font-bold text-lg">
+        <h2 className="font-bold text-xl">
           Information
         </h2>
 
-        <button
-          onClick={onClose}
-          className="text-xl"
-        >
-          ✕
-        </button>
+
       </div>
 
-      <div className="p-4">
+      <div className="p-4 overflow-y-auto h-[calc(100%-70px)]">
         {!person ? (
-          <p>Click a person to view information.</p>
+          <p className="text-gray-500">
+            Click a person to view information.
+          </p>
         ) : (
           <>
             <h1 className="text-2xl font-bold">
               {person.name}
             </h1>
 
-            <p className="mt-4">
-              ID: {person.id}
+            <p className="text-gray-500 mt-1">
+              {person.id}
             </p>
           </>
         )}
       </div>
+      <div
+      style={{
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
+        padding: "10px",
+        borderBottom: "1px solid #ddd",
+      }}
+    >
+
+
+    </div>
     </div>
   );
 }
