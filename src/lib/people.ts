@@ -1,51 +1,40 @@
 import people from "../data/people.json";
 import { Person } from "../types/person";
-
-export function getAllPeople(): Person[] {
-  return people as Person[];
+import relationships from "../data/relationship.json";
+export function getAllPeople() {
+  return people;
 }
 
-export function getPerson(id: string): Person | undefined {
-  return people.find((p) => p.id === id) as Person | undefined;
+export function getPerson(id: string) {
+  return people.find((person) => person.id === id);
 }
-
 export function getParents(id: string): Person[] {
-  const person = getPerson(id);
-
-  if (!person) return [];
-
-  const parents: Person[] = [];
-
-  if (person.father) {
-    const father = getPerson(person.father);
-    if (father) parents.push(father);
-  }
-
-  if (person.mother) {
-    const mother = getPerson(person.mother);
-    if (mother) parents.push(mother);
-  }
-
-  return parents;
+  return relationships
+    .filter(
+      (r) =>
+        (r.type === "father" || r.type === "mother") &&
+        r.target === id
+    )
+    .map((r) => getPerson(r.source))
+    .filter((p): p is Person => p !== undefined);
 }
-
 export function getChildren(id: string): Person[] {
-  const person = getPerson(id);
-
-  if (!person) return [];
-
-  return person.children
-    .map((childId) => getPerson(childId))
+  return relationships
+    .filter(
+      (r) =>
+        (r.type === "father" || r.type === "mother") &&
+        r.source === id
+    )
+    .map((r) => getPerson(r.target))
     .filter((p): p is Person => p !== undefined);
 }
 
 export function getSpouses(id: string): Person[] {
-  const person = getPerson(id);
-
-  if (!person) return [];
-
-  return (person.spouses ?? [])
-    .map((spouseId) => getPerson(spouseId))
+  return relationships
+    .filter(
+      (r) => r.type === "spouse" && r.source === id
+    )
+    .map((r) => getPerson(r.target))
     .filter((p): p is Person => p !== undefined);
 }
 

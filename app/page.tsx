@@ -60,6 +60,7 @@ export default function HomePage() {
             personId={selectedId}
             open={panelOpen}
             onClose={() => setPanelOpen(false)}
+            onSelect={handleSelect}
           />
         )}
         <FamilyGraph
