@@ -8,6 +8,7 @@ import {
   getChildren,
   getSpouses,
 } from "@/src/lib/people";
+import { getGroupedRelationships } from "../lib/relationship";
 
 type Props = {
   personId?: string;
@@ -45,9 +46,7 @@ export default function PersonInfo({
     );
   }
 
-  const parents = getParents(person.id);
-  const children = getChildren(person.id);
-  const spouses = getSpouses(person.id);
+  const grouped = getGroupedRelationships(person.id);
 
   return (
     <div
@@ -140,58 +139,36 @@ export default function PersonInfo({
 
       <hr />
       
-      <h3>👨 Family</h3>
+      <h3>Relationships</h3>
 
-      <p><strong>Parents</strong></p>
-      <ul>
-        {parents.map((parent) => (
-          <li
-            key={parent.id}
-            onClick={() => onSelect?.(parent.id)}
-            style={{
-              cursor: "pointer",
-              color: "#2563eb",
-              marginBottom: 6,
-            }}
-          >
-            {parent.name}
-          </li>
-        ))}
-      </ul>
+      {Object.entries(grouped).map(([type, people]) => (
+        <div key={type} style={{ marginBottom: 20 }}>
+          <h4 style={{ textTransform: "capitalize" }}>
+            {type}
+          </h4>
 
-      <p><strong>Spouses</strong></p>
-      <ul>
-        {spouses.map((spouse) => (
-          <li
-            key={spouse.id}
-            onClick={() => onSelect?.(spouse.id)}
-            style={{
-              cursor: "pointer",
-              color: "#2563eb",
-              marginBottom: 6,
-            }}
-          >
-            {spouse.name}
-          </li>
-        ))}
-      </ul>
-
-      <p><strong>Children</strong></p>
-      <ul>
-        {children.map((child) => (
-          <li
-            key={child.id}
-            onClick={() => onSelect?.(child.id)}
-            style={{
-              cursor: "pointer",
-              color: "#2563eb",
-              marginBottom: 6,
-            }}
-          >
-            {child.name}
-          </li>
-        ))}
-      </ul>
+          <ul>
+            {people.map((person) => (
+            <li key={`${type}-${person.id}`}>
+              <button
+                onClick={() => onSelect?.(person.id)}
+                style={{
+                  background: "none",
+                  border: "none",
+                  padding: 0,
+                  color: "#2563eb",
+                  cursor: "pointer",
+                  textAlign: "left",
+                  font: "inherit",
+                }}
+              >
+                {person.name}
+              </button>
+            </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
   );
 }

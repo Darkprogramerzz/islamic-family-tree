@@ -1,323 +1,83 @@
 [
-  {
+  { "source": "P002", "target": "P001", "type": "father" },
+  { "source": "P003", "target": "P001", "type": "mother" },
 
-    "source": "P002",
-    "target": "P001",
-    "type": "father"
-  },
+  { "source": "P004", "target": "P002", "type": "father" },
+  { "source": "P005", "target": "P002", "type": "mother" },
 
-  {
+  { "source": "P004", "target": "P030", "type": "father" },
+  { "source": "P005", "target": "P030", "type": "mother" },
 
-    "source": "P003",
-    "target": "P001",
-    "type": "mother"
-  },
+  { "source": "P004", "target": "P031", "type": "father" },
+  { "source": "P005", "target": "P031", "type": "mother" },
 
-  {
+  { "source": "P004", "target": "P032", "type": "father" },
+  { "source": "P005", "target": "P032", "type": "mother" },
 
-    "source": "P004",
-    "target": "P002",
-    "type": "father"
-  },
-  {
+  { "source": "P001", "target": "P010", "type": "spouse" },
+  { "source": "P001", "target": "P011", "type": "spouse" },
+  { "source": "P001", "target": "P012", "type": "spouse" },
+  { "source": "P001", "target": "P013", "type": "spouse" },
+  { "source": "P001", "target": "P014", "type": "spouse" },
+  { "source": "P001", "target": "P015", "type": "spouse" },
+  { "source": "P001", "target": "P016", "type": "spouse" },
+  { "source": "P001", "target": "P017", "type": "spouse" },
+  { "source": "P001", "target": "P018", "type": "spouse" },
+  { "source": "P001", "target": "P019", "type": "spouse" },
+  { "source": "P001", "target": "P020", "type": "spouse" },
 
-    "source": "P005",
-    "target": "P002",
-    "type": "mother"
-  },
-  {
+  { "source": "P001", "target": "P100", "type": "father" },
+  { "source": "P010", "target": "P100", "type": "mother" },
 
-    "source": "P004",
-    "target": "P030",
-    "type": "father"
-  },
-  {
-  
-    "source": "P005",
-    "target": "P030",
-    "type": "mother"
-  },
-  {
+  { "source": "P001", "target": "P101", "type": "father" },
+  { "source": "P010", "target": "P101", "type": "mother" },
 
-    "source": "P004",
-    "target": "P031",
-    "type": "father"
-  },
-  {
+  { "source": "P001", "target": "P102", "type": "father" },
+  { "source": "P010", "target": "P102", "type": "mother" },
 
-    "source": "P005",
-    "target": "P031",
-    "type": "mother"
-  },
-  {
+  { "source": "P001", "target": "P103", "type": "father" },
+  { "source": "P010", "target": "P103", "type": "mother" },
 
-    "source": "P004",
-    "target": "P032",
-    "type": "father"
-  },
-  {
+  { "source": "P001", "target": "P104", "type": "father" },
+  { "source": "P010", "target": "P104", "type": "mother" },
 
-    "source": "P005",
-    "target": "P032",
-    "type": "mother"
-  },
+  { "source": "P001", "target": "P105", "type": "father" },
+  { "source": "P010", "target": "P105", "type": "mother" },
 
-  {
+  { "source": "P001", "target": "P106", "type": "father" },
 
-    "source": "P001",
-    "target": "P010",
-    "type": "spouse"
-  },
-  {
+  { "source": "P030", "target": "P110", "type": "father" },
 
-    "source": "P001",
-    "target": "P011",
-    "type": "spouse"
-  },
-  {
+  { "source": "P104", "target": "P110", "type": "spouse" },
 
-    "source": "P001",
-    "target": "P012",
-    "type": "spouse"
-  },
-  {
+  { "source": "P110", "target": "P120", "type": "father" },
+  { "source": "P104", "target": "P120", "type": "mother" },
 
-    "source": "P001",
-    "target": "P013",
-    "type": "spouse"
-  },
-  {
+  { "source": "P110", "target": "P121", "type": "father" },
+  { "source": "P104", "target": "P121", "type": "mother" },
 
-    "source": "P001",
-    "target": "P014",
-    "type": "spouse"
-  },
-  {
+  { "source": "P001", "target": "P110", "type": "son_in_law" },
 
-    "source": "P001",
-    "target": "P015",
-    "type": "spouse"
-  },
-  {
+  { "source": "P110", "target": "P001", "type": "father_in_law" },
 
-    "source": "P001",
-    "target": "P016",
-    "type": "spouse"
-  },
-  {
+  { "source": "P001", "target": "P120", "type": "grandfather" },
+  { "source": "P001", "target": "P121", "type": "grandfather" },
 
-    "source": "P001",
-    "target": "P017",
-    "type": "spouse"
-  },
-  {
+  { "source": "P120", "target": "P001", "type": "grandson" },
+  { "source": "P121", "target": "P001", "type": "grandson" },
 
-    "source": "P001",
-    "target": "P018",
-    "type": "spouse"
-  },
-  {
+  { "source": "P001", "target": "P030", "type": "uncle" },
+  { "source": "P030", "target": "P001", "type": "nephew" },
 
-    "source": "P001",
-    "target": "P019",
-    "type": "spouse"
-  },
-  {
+  { "source": "P001", "target": "P031", "type": "uncle" },
+  { "source": "P031", "target": "P001", "type": "nephew" },
 
-    "source": "P001",
-    "target": "P020",
-    "type": "spouse"
-  },
+  { "source": "P001", "target": "P032", "type": "uncle" },
+  { "source": "P032", "target": "P001", "type": "nephew" },
 
-  {
+  { "source": "P110", "target": "P120", "type": "parent" },
+  { "source": "P110", "target": "P121", "type": "parent" },
 
-    "source": "P001",
-    "target": "P100",
-    "type": "father"
-  },
-  {
-
-    "source": "P010",
-    "target": "P100",
-    "type": "mother"
-  },
-
-  {
-
-    "source": "P001",
-    "target": "P101",
-    "type": "father"
-  },
-  {
-
-    "source": "P010",
-    "target": "P101",
-    "type": "mother"
-  },
-
-  {
-
-    "source": "P001",
-    "target": "P102",
-    "type": "father"
-  },
-
-  {
-
-    "source": "P010",
-    "target": "P102",
-    "type": "mother"
-  },
-
-  {
-
-    "source": "P001",
-    "target": "P103",
-    "type": "father"
-  },
-  {
-
-    "source": "P010",
-    "target": "P103",
-    "type": "mother"
-  },
-
-  {
-
-    "source": "P001",
-    "target": "P104",
-    "type": "father"
-  },
-
-  {
-
-    "source": "P010",
-    "target": "P104",
-    "type": "mother"
-  },
-
-
-  {
-
-    "source": "P001",
-    "target": "P105",
-    "type": "father"
-  },
-  {
-
-    "source": "P010",
-    "target": "P105",
-    "type": "mother"
-  },
-
-  {
-
-    "source": "P001",
-    "target": "P106",
-    "type": "father"
-  },
-
-  {
-
-    "source": "P030",
-    "target": "P110",
-    "type": "father"
-  },
-
-  {
-
-    "source": "P104",
-    "target": "P110",
-    "type": "spouse"
-  },
-
-  {
-
-    "source": "P110",
-    "target": "P120",
-    "type": "father"
-  },
-
-  {
-
-    "source": "P104",
-    "target": "P120",
-    "type": "mother"
-  },
-
-
-  {
-
-    "source": "P110",
-    "target": "P121",
-    "type": "father"
-  },
-
-  {
-
-    "source": "P104",
-    "target": "P121",
-    "type": "mother"
-  },
-
-  {
-    "source": "P010",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P011",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P012",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P013",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P014",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P015",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P016",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P017",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P018",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P019",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P020",
-    "target": "P001",
-    "type": "spouse"
-  },
-  {
-    "source": "P110",
-    "target": "P104",
-    "type": "spouse"
-  }
+  { "source": "P120", "target": "P121", "type": "brother" },
+  { "source": "P121", "target": "P120", "type": "brother" }
 ]
